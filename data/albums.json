@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-02T19:00:18-03:00",
+  "updatedAt": "2026-12-03T07:40:16-03:00",
   "albums": [
+    {
+      "id": "2c2735",
+      "emoji": "🌊",
+      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
+      "date": "03/12/2026",
+      "url": "https://fotopix.com.br/album/2c2735"
+    },
+    {
+      "id": "2c5f40",
+      "emoji": "📷",
+      "title": "Treino Cidade Alpha Corrida Manhã - Eusébio",
+      "date": "03/12/2026",
+      "url": "https://fotopix.com.br/album/2c5f40"
+    },
+    {
+      "id": "2c2a1d",
+      "emoji": "📷",
+      "title": "Treino Ibiratemi Corrida Manhã - Fortaleza",
+      "date": "03/12/2026",
+      "url": "https://fotopix.com.br/album/2c2a1d"
+    },
+    {
+      "id": "2c29ab",
+      "emoji": "🚴",
+      "title": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza",
+      "date": "03/12/2026",
+      "url": "https://fotopix.com.br/album/2c29ab"
+    },
+    {
+      "id": "2c5f3c",
+      "emoji": "📷",
+      "title": "Treino Jardins de Monet Corrida Manhã - Eusébio",
+      "date": "03/12/2026",
+      "url": "https://fotopix.com.br/album/2c5f3c"
+    },
     {
       "id": "2c2893",
       "emoji": "🌆",
@@ -70,41 +105,6 @@
       "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
       "date": "29/11/2026",
       "url": "https://fotopix.com.br/album/2a63ff"
-    },
-    {
-      "id": "2c1424",
-      "emoji": "📷",
-      "title": "CRECI RUN - Corrida - Fortaleza",
-      "date": "29/11/2026",
-      "url": "https://fotopix.com.br/album/2c1424"
-    },
-    {
-      "id": "2c140d",
-      "emoji": "📷",
-      "title": "Giro d italia - ciclismo - Fortaleza",
-      "date": "29/11/2026",
-      "url": "https://fotopix.com.br/album/2c140d"
-    },
-    {
-      "id": "2a63d4",
-      "emoji": "🌊",
-      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
-      "date": "29/11/2026",
-      "url": "https://fotopix.com.br/album/2a63d4"
-    },
-    {
-      "id": "2a63fc",
-      "emoji": "🌆",
-      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
-      "date": "28/11/2026",
-      "url": "https://fotopix.com.br/album/2a63fc"
-    },
-    {
-      "id": "2a63d2",
-      "emoji": "🌊",
-      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
-      "date": "28/11/2026",
-      "url": "https://fotopix.com.br/album/2a63d2"
     }
   ]
 }

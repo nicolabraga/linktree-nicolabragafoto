@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-06T08:00:21-03:00",
+  "updatedAt": "2026-12-06T08:40:10-03:00",
   "albums": [
+    {
+      "id": "2c5c4b",
+      "emoji": "📷",
+      "title": "32ª Corrida UNIFOR - Corrida - Fortaleza",
+      "date": "06/12/2026",
+      "url": "https://fotopix.com.br/album/2c5c4b"
+    },
     {
       "id": "2c275c",
       "emoji": "🌊",
@@ -98,13 +105,6 @@
       "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
       "date": "02/12/2026",
       "url": "https://fotopix.com.br/album/2c2728"
-    },
-    {
-      "id": "2c2886",
-      "emoji": "🌆",
-      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
-      "date": "01/12/2026",
-      "url": "https://fotopix.com.br/album/2c2886"
     }
   ]
 }

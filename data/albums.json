@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-08T07:40:11-03:00",
+  "updatedAt": "2026-12-08T08:00:20-03:00",
   "albums": [
+    {
+      "id": "2c9971",
+      "emoji": "📷",
+      "title": "Treino Cidade Alpha Corrida Manhã - Eusébio",
+      "date": "08/12/2026",
+      "url": "https://fotopix.com.br/album/2c9971"
+    },
     {
       "id": "2c2a44",
       "emoji": "📷",
@@ -98,13 +105,6 @@
       "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
       "date": "04/12/2026",
       "url": "https://fotopix.com.br/album/2c273f"
-    },
-    {
-      "id": "2c2a24",
-      "emoji": "📷",
-      "title": "Treino Ibiratemi Corrida Manhã - Fortaleza",
-      "date": "04/12/2026",
-      "url": "https://fotopix.com.br/album/2c2a24"
     }
   ]
 }

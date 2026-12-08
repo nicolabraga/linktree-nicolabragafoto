@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T19:20:11-03:00",
+  "updatedAt": "2026-12-08T07:20:11-03:00",
   "albums": [
+    {
+      "id": "2c2772",
+      "emoji": "🌊",
+      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
+      "date": "08/12/2026",
+      "url": "https://fotopix.com.br/album/2c2772"
+    },
+    {
+      "id": "2c9959",
+      "emoji": "📷",
+      "title": "Treino Jardins de Monet Corrida Manhã - Eusébio",
+      "date": "08/12/2026",
+      "url": "https://fotopix.com.br/album/2c9959"
+    },
     {
       "id": "2c28c3",
       "emoji": "🌆",
@@ -91,20 +105,6 @@
       "title": "Treino Cidade Alpha Corrida Manhã - Eusébio",
       "date": "03/12/2026",
       "url": "https://fotopix.com.br/album/2c5f40"
-    },
-    {
-      "id": "2c2a1d",
-      "emoji": "📷",
-      "title": "Treino Ibiratemi Corrida Manhã - Fortaleza",
-      "date": "03/12/2026",
-      "url": "https://fotopix.com.br/album/2c2a1d"
-    },
-    {
-      "id": "2c29ab",
-      "emoji": "🚴",
-      "title": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza",
-      "date": "03/12/2026",
-      "url": "https://fotopix.com.br/album/2c29ab"
     }
   ]
 }

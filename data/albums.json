@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-12T18:40:12-03:00",
+  "updatedAt": "2026-12-13T07:40:11-03:00",
   "albums": [
+    {
+      "id": "2cc05f",
+      "emoji": "📷",
+      "title": "Jungle Run - Corrida - Fortaleza",
+      "date": "13/12/2026",
+      "url": "https://fotopix.com.br/album/2cc05f"
+    },
+    {
+      "id": "2c27aa",
+      "emoji": "🌊",
+      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
+      "date": "13/12/2026",
+      "url": "https://fotopix.com.br/album/2c27aa"
+    },
     {
       "id": "2c28f4",
       "emoji": "🌆",
@@ -91,20 +105,6 @@
       "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
       "date": "08/12/2026",
       "url": "https://fotopix.com.br/album/2c28c9"
-    },
-    {
-      "id": "2c9971",
-      "emoji": "📷",
-      "title": "Treino Cidade Alpha Corrida Manhã - Eusébio",
-      "date": "08/12/2026",
-      "url": "https://fotopix.com.br/album/2c9971"
-    },
-    {
-      "id": "2c2a44",
-      "emoji": "📷",
-      "title": "Treino Ibiratemi Corrida Manhã - Fortaleza",
-      "date": "08/12/2026",
-      "url": "https://fotopix.com.br/album/2c2a44"
     }
   ]
 }

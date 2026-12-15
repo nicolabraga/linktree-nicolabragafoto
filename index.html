@@ -58,12 +58,21 @@ nav{display:flex;flex-direction:column;gap:10px}
 .link.main .t b{font-weight:700}
 .link .t small{font-size:12px;color:var(--muted)}
 .link.main .t small{color:#1d3328}
-.row{display:flex;gap:12px;overflow-x:auto;margin:0 -20px;padding:0 20px;scrollbar-width:none;scroll-snap-type:x mandatory}
-.row::-webkit-scrollbar{display:none}
-.today{flex:0 0 168px;height:216px;border-radius:18px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line2);scroll-snap-align:start}
-.today .k{font-size:11px;font-weight:700;letter-spacing:.08em;opacity:.85}
-.today .p{font-size:20px;line-height:1.12;font-weight:800}
-.today .s{font-size:12px;opacity:.85}
+.daygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dcard{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:border-color .15s,transform .15s}
+.dcard:hover{border-color:var(--accent)}
+.dcard:active{transform:scale(.99)}
+.dcard.wide{grid-column:1/-1}
+.dcard .ph{position:relative;display:block;aspect-ratio:900/646;background:var(--fb,#13211a)}
+.dcard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.dcard .ph .tag{position:absolute;top:8px;left:8px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.dcard .ph .fb{position:absolute;left:12px;bottom:10px;right:12px;font-weight:800;font-size:18px;line-height:1.1;color:var(--fbink,#fff)}
+.dcard .cap{display:flex;align-items:center;gap:8px;padding:10px 12px;min-height:48px}
+.dcard .cap span{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.dcard .cap b{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dcard .cap small{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dcard.wide .cap b{font-size:15px}
+.sk-card{aspect-ratio:900/700;border-radius:16px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line2);background:var(--card);font-weight:600;font-size:13px}
 .chip[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
@@ -151,8 +160,8 @@ footer span{font-size:12px;color:var(--muted)}
 
   <section id="hoje">
     <div class="sec-head"><h2 id="hojeTitle">Saiu hoje</h2><span id="hojeData"></span></div>
-    <div class="row" id="hojeRow">
-      <div class="today skeleton"></div><div class="today skeleton"></div><div class="today skeleton"></div>
+    <div class="daygrid" id="hojeRow">
+      <div class="sk-card skeleton" style="grid-column:1/-1"></div><div class="sk-card skeleton"></div><div class="sk-card skeleton"></div>
     </div>
   </section>
 
@@ -233,10 +242,14 @@ footer span{font-size:12px;color:var(--muted)}
     state.latest = latest;
     $('hojeTitle').textContent = latest === today ? 'Saiu hoje' : 'Últimos álbuns';
     $('hojeData').textContent = items.length ? items[0].date : '';
-    $('hojeRow').innerHTML = items.map(function (a) {
-      return '<a class="today" href="' + esc(a.url) + '" target="_blank" rel="noopener" style="background:' + a.bg + ';color:' + a.ink + '">' +
-        '<span class="tag">NOVO</span><span style="display:flex;flex-direction:column;gap:4px">' +
-        '<span class="k">' + esc(a.turno) + '</span><span class="p">' + esc(a.place) + '</span><span class="s">' + esc(a.sub) + '</span></span></a>';
+    var odd = items.length % 2 === 1;
+    $('hojeRow').innerHTML = items.map(function (a, i) {
+      var wide = items.length === 1 || (odd && i === 0);
+      var sub = a.cat === 'pv' ? 'Prova · ' + a.sub : a.kind + (a.sub ? ' · ' + a.sub : '');
+      var img = a.capa ? '<img src="' + esc(a.capa) + '" alt="Capa do álbum ' + esc(a.place) + ' ' + a.date + '" loading="' + (i < 3 ? 'eager' : 'lazy') + '" onerror="this.remove()">' : '';
+      return '<a class="dcard' + (wide ? ' wide' : '') + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">' +
+        '<span class="ph" style="--fb:' + a.bg + ';--fbink:' + a.ink + '"><span class="fb">' + esc(a.place) + '</span>' + img + '<span class="tag">NOVO</span></span>' +
+        '<span class="cap"><span><b>' + esc(a.place) + '</b><small>' + esc(sub) + '</small></span>' + chev + '</span></a>';
     }).join('');
   }
   function renderChips() {
@@ -280,7 +293,7 @@ footer span{font-size:12px;color:var(--muted)}
     renderToday(state.all, state.today);
     renderList();
   }).catch(function () {
-    $('hojeRow').innerHTML = '<p class="empty" style="flex:1">Não consegui carregar os álbuns agora. Veja direto na <a href="https://fotopix.com.br" style="color:#a8d5b5">Fotopix</a>.</p>';
+    $('hojeRow').innerHTML = '<p class="empty" style="grid-column:1/-1">Não consegui carregar os álbuns agora. Veja direto na <a href="https://fotopix.com.br" style="color:#a8d5b5">Fotopix</a>.</p>';
   });
 })();
 </script>

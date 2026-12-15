@@ -44,7 +44,7 @@ section{display:flex;flex-direction:column;gap:14px}
 .event img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .event .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,6,0) 20%,rgba(10,8,6,.92) 100%)}
 .event .body{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:6px}
-.tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.08em;padding:5px 9px;border-radius:10px;background:var(--accent);color:var(--bg)}
+.tag{font-style:normal;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.08em;padding:5px 9px;border-radius:10px;background:var(--accent);color:var(--bg)}
 .event .name{font-size:24px;line-height:1.1;font-weight:800}
 .event .where{font-size:13px;color:#eadfd6}
 .event .cta{margin-top:6px;align-self:flex-start;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border-radius:20px;background:#fff;color:#1a120c;font-weight:700;font-size:14px}
@@ -65,7 +65,7 @@ nav{display:flex;flex-direction:column;gap:10px}
 .dcard.wide{grid-column:1/-1}
 .dcard .ph{position:relative;display:block;aspect-ratio:900/646;background:var(--fb,#13211a)}
 .dcard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.dcard .ph .tag{position:absolute;top:8px;left:8px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.dcard .cap .tag{align-self:center;font-size:10px;padding:4px 7px}
 .dcard .ph .fb{position:absolute;left:12px;bottom:10px;right:12px;font-weight:800;font-size:18px;line-height:1.1;color:var(--fbink,#fff)}
 .dcard .cap{display:flex;align-items:center;gap:8px;padding:10px 12px;min-height:48px}
 .dcard .cap span{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
@@ -242,14 +242,14 @@ footer span{font-size:12px;color:var(--muted)}
     state.latest = latest;
     $('hojeTitle').textContent = latest === today ? 'Saiu hoje' : 'Últimos álbuns';
     $('hojeData').textContent = items.length ? items[0].date : '';
-    var odd = items.length % 2 === 1;
+    var odd = items.length % 2 === 1, latestIsToday = latest === today;
     $('hojeRow').innerHTML = items.map(function (a, i) {
       var wide = items.length === 1 || (odd && i === 0);
-      var sub = a.cat === 'pv' ? 'Prova · ' + a.sub : a.kind + (a.sub ? ' · ' + a.sub : '');
+      var sub = a.cat === 'pv' ? 'Prova' : a.kind + (wide && a.sub ? ' · ' + a.sub : '');
       var img = a.capa ? '<img src="' + esc(a.capa) + '" alt="Capa do álbum ' + esc(a.place) + ' ' + a.date + '" loading="' + (i < 3 ? 'eager' : 'lazy') + '" onerror="this.remove()">' : '';
       return '<a class="dcard' + (wide ? ' wide' : '') + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">' +
-        '<span class="ph" style="--fb:' + a.bg + ';--fbink:' + a.ink + '"><span class="fb">' + esc(a.place) + '</span>' + img + '<span class="tag">NOVO</span></span>' +
-        '<span class="cap"><span><b>' + esc(a.place) + '</b><small>' + esc(sub) + '</small></span>' + chev + '</span></a>';
+        '<span class="ph" style="--fb:' + a.bg + ';--fbink:' + a.ink + '"><span class="fb">' + esc(a.place) + '</span>' + img + '</span>' +
+        '<span class="cap"><span><b>' + esc(a.place) + '</b><small>' + esc(sub) + '</small></span>' + (latestIsToday ? '<em class="tag">NOVO</em>' : '') + chev + '</span></a>';
     }).join('');
   }
   function renderChips() {

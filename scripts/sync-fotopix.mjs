@@ -41,6 +41,7 @@ const decodeEntities = s => s
 const GQL_URL = 'https://graphql.banlek.com/graphql';
 const GQL_HASH = '0890b8c122390fb39be001b264c39c3f1704c89fb0dad971439bacc7024ac4e6';
 const API_TITLES = new Map(); // href -> título vindo da API
+const API_ITEMS = [];         // itens completos da API (capa, local, data), na ordem recebida
 
 async function listHrefs(months = 2) {
   const pages = months > 2 ? 3 : 2; // 32 álbuns por página (~1 mês de treinos)
@@ -61,6 +62,7 @@ async function listHrefs(months = 2) {
     for (const a of items) {
       const href = `https://fotopix.com.br/album/${Number(a.id).toString(16)}`;
       hrefs.push(href);
+      API_ITEMS.push(a);
       if (a.titulo) API_TITLES.set(href, decodeEntities(String(a.titulo)).replace(/\s+/g, ' ').trim());
     }
     if (items.length < 32) break;
@@ -109,6 +111,39 @@ if (MODE === 'linktree') {
   fs.writeFileSync('index.html', newIndex);
   console.log('Álbuns novos:\n' + fresh.map(l => '- ' + l.text).join('\n'));
 } else if (MODE === 'nicolabragafoto') {
+  // Linktree novo (linktree.nicolabraga.app): lista direto da API, com capa, local e data de cada álbum.
+  // O site usa: álbuns do dia, álbuns recentes com filtros por local e "Evento em destaque" (próxima prova ou a última).
+  await listHrefs();
+  const current = fs.existsSync('data/albums.json') ? JSON.parse(fs.readFileSync('data/albums.json', 'utf8')) : { albums: [] };
+  const seen = new Set();
+  const albums = [];
+  for (const a of API_ITEMS) {
+    const id = Number(a.id).toString(16);
+    if (seen.has(id)) continue;
+    seen.add(id);
+    const full = decodeEntities(String(a.titulo || '')).replace(/\s+/g, ' ').trim();
+    const dm = full.match(/(\d{2})\/{1,2}(\d{2})\/(\d{4})/);
+    const di = String(a.data_inicio || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+    const iso = di ? `${di[1]}-${di[2]}-${di[3]}` : (dm ? `${dm[3]}-${dm[2]}-${dm[1]}` : '');
+    const date = iso ? iso.split('-').reverse().join('/') : '';
+    const title = (dm ? full.slice(0, dm.index) : full).replace(/[\s\-–]+$/, '').trim();
+    const end = a.endereco_completo || {};
+    const cidade = end.cidade || end.municipio || '';
+    const uf = end.uf || end.estado || '';
+    const local = [end.local, [cidade, uf].filter(Boolean).join(' - ')].filter(Boolean).join(', ');
+    albums.push({
+      id, emoji: emojiFor(full), title, date, iso,
+      url: a.slug ? `https://fotopix.com.br/album/${a.slug}` : `https://fotopix.com.br/album/${id}`,
+      local, capa: a.capa?.img || a.capa?.thumb || '',
+    });
+    if (albums.length >= 48) break;
+  }
+  if (!albums.length) throw new Error('API sem álbuns');
+  if (JSON.stringify(albums) === JSON.stringify(current.albums)) { console.log('Nenhum álbum novo.'); process.exit(0); }
+  fs.writeFileSync('data/albums.json', JSON.stringify({ updatedAt: ISO, albums }, null, 2) + '\n');
+  const before = new Set((current.albums || []).map(a => a.id));
+  console.log('Álbuns novos no site:\n' + albums.filter(a => !before.has(a.id)).map(a => `- ${a.title} (${a.date})`).join('\n'));
+} else if (MODE === 'nicolabragafoto-antigo') {
   const cache = parseLinks(await (await get(`${LINKTREE_RAW}?t=${Date.now()}`)).text());
   const current = JSON.parse(fs.readFileSync('data/albums.json', 'utf8'));
   const oldEmoji = Object.fromEntries(current.albums.map(a => [a.id, a.emoji]));

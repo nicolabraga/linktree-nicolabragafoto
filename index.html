@@ -1,128 +1,288 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3" />
-<title>nicolabragafoto</title>
-<meta name="description" content="Fotógrafo especialista em esportes e eventos · Corridas, ciclismo e eventos corporativos · Fortaleza, CE · Atendo todo o Brasil" />
-<meta property="og:title" content="nicolabragafoto" />
-<meta property="og:description" content="📸 Fotógrafo especialista em esportes e eventos · 🏅 Corridas | Ciclismo | Eventos corporativos · 📍 Fortaleza, CE" />
-<meta property="og:image" content="https://linktree-nicolabragafoto.netlify.app/assets/og-image.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://linktree-nicolabragafoto.netlify.app/" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="nicolabragafoto" />
-<meta name="twitter:description" content="📸 Fotógrafo especialista em esportes e eventos · 🏅 Corridas | Ciclismo | Eventos corporativos · 📍 Fortaleza, CE" />
-<meta name="twitter:image" content="https://linktree-nicolabragafoto.netlify.app/assets/og-image.jpg" />
-<link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png" />
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>nicolabragafoto · fotos de corrida, pedal e eventos</title>
+<meta name="description" content="Fotos de corrida, pedal e eventos em Fortaleza. Álbuns de treino da Beira Mar, Sabiaguaba, Eusébio e Iguatemi.">
+<meta name="theme-color" content="#0b1410">
+<meta property="og:title" content="nicolabragafoto">
+<meta property="og:description" content="Fotos de corrida, pedal e eventos em Fortaleza. Ache o seu álbum.">
+<meta property="og:image" content="https://linktree.nicolabraga.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://linktree.nicolabraga.app/">
+<link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1410;--card:#13211a;--line:#23362b;--line2:#2c4537;--ink:#e8f2ec;--muted:#9db8a8;--accent:#a8d5b5}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.page{max-width:440px;margin:0 auto;padding:36px 20px 40px;display:flex;flex-direction:column;gap:28px}
+header{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.avatar{width:104px;height:104px;border-radius:50%;padding:3px;background:var(--accent)}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center;display:block;border:3px solid var(--bg)}
+h1{margin:4px 0 0;font-size:22px;font-weight:800;letter-spacing:-.01em}
+.bio{margin:0;font-size:14px;line-height:1.6;color:#b7cdbf}
+.bio a{color:var(--accent);font-weight:700}
+.nw{white-space:nowrap}
+.pill{margin-top:4px;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line2);background:var(--card);display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}
+h2{margin:0;font-size:18px;font-weight:800}
+section{display:flex;flex-direction:column;gap:14px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.sec-head span{font-size:13px;color:var(--muted)}
+.event{position:relative;display:block;height:236px;border-radius:20px;overflow:hidden;border:1px solid var(--line2);background:linear-gradient(160deg,#8a3d0c,#5a2606 60%,#341503);color:#fff}
+.event img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.event .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,6,0) 20%,rgba(10,8,6,.92) 100%)}
+.event .body{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:6px}
+.tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.08em;padding:5px 9px;border-radius:10px;background:var(--accent);color:var(--bg)}
+.event .name{font-size:24px;line-height:1.1;font-weight:800}
+.event .where{font-size:13px;color:#eadfd6}
+.event .cta{margin-top:6px;align-self:flex-start;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border-radius:20px;background:#fff;color:#1a120c;font-weight:700;font-size:14px}
+nav{display:flex;flex-direction:column;gap:10px}
+.link{display:flex;align-items:center;gap:14px;min-height:60px;padding:0 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);transition:border-color .15s,transform .15s}
+.link:hover{border-color:var(--accent)}
+.link:active{transform:scale(.99)}
+.link.main{min-height:64px;background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.link .t{flex:1;display:flex;flex-direction:column;gap:2px}
+.link .t b{font-weight:600;font-size:15px}
+.link.main .t b{font-weight:700}
+.link .t small{font-size:12px;color:var(--muted)}
+.link.main .t small{color:#1d3328}
+.row{display:flex;gap:12px;overflow-x:auto;margin:0 -20px;padding:0 20px;scrollbar-width:none;scroll-snap-type:x mandatory}
+.row::-webkit-scrollbar{display:none}
+.today{flex:0 0 168px;height:216px;border-radius:18px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line2);scroll-snap-align:start}
+.today .k{font-size:11px;font-weight:700;letter-spacing:.08em;opacity:.85}
+.today .p{font-size:20px;line-height:1.12;font-weight:800}
+.today .s{font-size:12px;opacity:.85}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line2);background:var(--card);font-weight:600;font-size:13px}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.list{display:flex;flex-direction:column;gap:8px}
+.item{display:flex;align-items:center;gap:12px;min-height:68px;padding:8px 12px 8px 8px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.item:hover{border-color:var(--accent)}
+.badge{flex:0 0 52px;height:52px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--line2)}
+.badge b{font-size:18px;font-weight:800;line-height:1}
+.badge i{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.06em}
+.item .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.item .t b{font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .t small{font-size:12px;color:var(--muted)}
+.more{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;border:1px solid var(--accent);color:var(--accent);font-weight:700;font-size:14px;background:none;width:100%}
+.empty{margin:0;padding:20px;text-align:center;font-size:14px;color:var(--muted);background:var(--card);border-radius:14px}
+footer{display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:8px}
+footer img{width:120px;height:auto;opacity:.9}
+footer span{font-size:12px;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--accent);color:var(--bg);font-weight:700;font-size:14px;padding:12px 18px;border-radius:14px;transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.skeleton{background:linear-gradient(90deg,#13211a,#1a2c23,#13211a);background-size:200% 100%;animation:sk 1.2s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+</style>
 </head>
 <body>
+<main class="page">
 
-<div class="page">
+  <header>
+    <div class="avatar"><img src="/assets/portrait.jpg" alt="Nicola Braga fotografando" width="98" height="98"></div>
+    <h1>nicolabragafoto</h1>
+    <p class="bio">📸 Fotos de corrida, pedal e eventos em <span class="nw">Fortaleza | CEO <a href="https://www.instagram.com/fotopixce/" target="_blank" rel="noopener">@fotopixce</a></span><br>📍 Beira Mar · Sabiaguaba · Eusébio</p>
+    <button class="pill" id="pix" type="button">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a8d5b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+      <span>Copiar chave Pix</span>
+    </button>
+  </header>
 
-  <!-- Cabeçalho -->
-  <div class="avatar-wrap">
-    <div class="avatar-inner">
-      <img class="avatar" src="https://img.linkme.bio/img/2025/12/11203119/9C6A5411menor.jpg" alt="Nicola Braga - Fotógrafo" />
-    </div>
-  </div>
-
-  <h1 class="name">nicolabragafoto</h1>
-
-  <p class="bio">
-    📸 Fotógrafo especialista em esportes e eventos<br>
-    🏅 Corridas | Ciclismo | Eventos corporativos<br>
-    📍 Fortaleza, CE • Atendo todo o Brasil<br>
-    <span class="orcamentos">💼 Orçamentos 👇</span><br>
-    📩 <a href="mailto:nicola.emfocosurf@gmail.com">nicola.emfocosurf@gmail.com</a>
-  </p>
-
-  <div class="pix-row">
-    <span>💠 Pix:</span>
-    <span class="pix-key" id="pixKey">d38eda0f-0370-4bce-8823-95020e4b2d8e</span>
-    <button class="pix-copy-btn" id="pixCopyBtn" type="button">📋 Copiar chave pix</button>
-  </div>
-
-  <!-- Links fixos -->
-  <nav class="links">
-    <a class="link-card cta-orcamento" href="https://wa.me/5585981246270?text=quero%20solicitar%20o%20meu%20or%C3%A7amento" target="_blank" rel="noopener">
-      <span class="link-icon">💬</span>
-      <span class="link-text">Solicite seu orçamento<small>Fale comigo no WhatsApp</small></span>
-      <span class="link-chevron">›</span>
+  <section id="evento" hidden>
+    <h2>Evento em destaque</h2>
+    <a class="event" id="evLink" href="https://fotopix.com.br" target="_blank" rel="noopener">
+      <img id="evImg" alt="" loading="lazy" onerror="this.remove()">
+      <div class="shade"></div>
+      <div class="body">
+        <span class="tag" id="evTag"></span>
+        <span class="name" id="evName"></span>
+        <span class="where" id="evWhere"></span>
+        <span class="cta"><span id="evCta">Ver fotos da prova</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a120c" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </div>
     </a>
+  </section>
 
-    <a class="link-card" href="https://photo-portfolio-delta-ashen.vercel.app/" target="_blank" rel="noopener">
-      <span class="link-icon">🖼️</span>
-      <span class="link-text">Portfólio de Fotos de Eventos<small>Veja meu trabalho completo</small></span>
-      <span class="link-chevron">›</span>
+  <nav aria-label="Links">
+    <a class="link main" href="https://chat.whatsapp.com/DKN5T3EguFgIU9tonK9Pxn" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b1410" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
+      <span class="t"><b>Receba os álbuns no WhatsApp</b><small>Entre no grupo e saiba primeiro</small></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0b1410" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-
-    <a class="link-card" href="https://www.instagram.com/nicolabragafoto/" target="_blank" rel="noopener">
-      <span class="link-icon">📷</span>
-      <span class="link-text">Instagram<small>@nicolabragafoto — fotos e bastidores</small></span>
-      <span class="link-chevron">›</span>
+    <a class="link" href="https://wa.me/5585981246270?text=quero%20solicitar%20o%20meu%20or%C3%A7amento" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a8d5b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+      <span class="t"><b>Solicite seu orçamento</b><small>Corridas, assessorias, empresas e festas</small></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db8a8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-
-    <a class="link-card" href="https://chat.whatsapp.com/DKN5T3EguFgIU9tonK9Pxn" target="_blank" rel="noopener">
-      <span class="link-icon alt">💬</span>
-      <span class="link-text">Receba os links no WhatsApp<small>Entre no grupo e receba os álbuns em primeira mão</small></span>
-      <span class="link-chevron">›</span>
+    <a class="link" href="https://nickolabraga.com.br/" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a8d5b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>
+      <span class="t"><b>Portfólio de eventos</b></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db8a8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-
-    <a class="link-card" href="https://fotopix.com.br/" target="_blank" rel="noopener">
-      <span class="link-icon">🖼️</span>
-      <span class="link-text">Nossa Plataforma — Fotopix<small>Encontre e compre suas fotos</small></span>
-      <span class="link-chevron">›</span>
+    <a class="link" href="https://www.instagram.com/nicolabragafoto/" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a8d5b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></svg>
+      <span class="t"><b>Instagram @nicolabragafoto</b></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db8a8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-
-    <a class="link-card" href="https://fotopix.fotto.com.br" target="_blank" rel="noopener">
-      <span class="link-icon alt">🎞️</span>
-      <span class="link-text">Nós da Fotto<small>fotopix.fotto.com.br</small></span>
-      <span class="link-chevron">›</span>
+    <a class="link" href="https://fotopix.com.br" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a8d5b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>
+      <span class="t"><b>Fotopix — compre suas fotos</b></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db8a8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <a class="link" href="https://fotopix.fotto.com.br" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a8d5b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <span class="t"><b>Fotto — ache sua foto por selfie</b><small>Reconhecimento facial</small></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db8a8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
   </nav>
 
-  <!-- Divisor -->
-  <div class="divider">
-    <span class="divider-title">✨ Álbuns recentes</span>
-    <span class="divider-line"></span>
-  </div>
-
-  <div class="updated-row">
-    <span id="updatedAt">atualizando...</span>
-    <button class="refresh-btn" id="refreshBtn" type="button"><span class="spin">↺</span> Atualizar</button>
-  </div>
-
-  <div class="albums" id="albumsList">
-    <div class="albums-empty">Carregando álbuns…</div>
-  </div>
-
-  <!-- Rodapé -->
-  <div class="footer">
-    <a class="footer-instagram" href="https://www.instagram.com/nicolabragafoto/" target="_blank" rel="noopener">
-      📷 @nicolabragafoto
-    </a>
-    <div class="footer-note">
-      Pix: d38eda0f-0370-4bce-8823-95020e4b2d8e
-      <button class="pix-copy-btn" id="pixCopyBtn2" type="button" style="margin-left:8px;">📋 Copiar</button>
+  <section id="hoje">
+    <div class="sec-head"><h2 id="hojeTitle">Saiu hoje</h2><span id="hojeData"></span></div>
+    <div class="row" id="hojeRow">
+      <div class="today skeleton"></div><div class="today skeleton"></div><div class="today skeleton"></div>
     </div>
-    <div class="footer-note">fotos em <a href="https://fotopix.com.br" target="_blank" rel="noopener">fotopix.com.br</a></div>
-  </div>
+  </section>
 
-</div>
+  <section>
+    <h2>Álbuns recentes</h2>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por local"></div>
+    <div class="list" id="list"></div>
+    <button class="more" id="more" type="button" hidden>Ver mais álbuns</button>
+    <a class="more" href="https://fotopix.com.br" target="_blank" rel="noopener" id="allLink" hidden>Ver todos na Fotopix</a>
+  </section>
 
-<div class="toast" id="toast">✅ Chave Pix copiada!</div>
+  <footer>
+    <img src="/assets/logo-white.png" alt="Nicola Braga Fotografia" width="120" height="80">
+    <span>fotos em fotopix.com.br · fotto</span>
+  </footer>
+</main>
+<div class="toast" id="toast" role="status">Chave Pix copiada</div>
 
-<script src="script.js"></script>
+<script>
+(function () {
+  var PIX = 'd38eda0f-0370-4bce-8823-95020e4b2d8e';
+  var WD = ['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
+  var WDL = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  // Cores dos stories por dia da semana
+  var COL = {
+    dom:['linear-gradient(160deg,#8a3d0c,#5a2606 60%,#341503)','#fff'],
+    seg_m:['linear-gradient(160deg,#ffffff,#e4ebe6)','#14201a'],
+    seg_n:['linear-gradient(160deg,#1d3328,#0c1611)','#e8f2ec'],
+    ter:['linear-gradient(160deg,#7a1621,#4a0a10 55%,#2a0509)','#fff'],
+    qua:['linear-gradient(160deg,#9a7400,#684e00 60%,#3b2c00)','#fff'],
+    sex:['linear-gradient(160deg,#472070,#2a0f45 60%,#170826)','#fff'],
+    sab:['linear-gradient(160deg,#173068,#0a1630 60%,#060d1d)','#fff']
+  };
+  var FILTERS = [['todos','Todos'],['bm','Beira Mar Manhã'],['tn','Tarde|Noite'],['sb','Sabiaguaba'],['eu','Eusébio'],['ig','Iguatemi'],['pv','Provas']];
+  var state = { f: 'todos', limit: 8, all: [] };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function parse(a) {
+    var t = a.title || '', low = t.toLowerCase();
+    var iso = a.iso || (a.date || '').split('/').reverse().join('-');
+    var p = iso.split('-'), d = new Date(+p[0], +p[1] - 1, +p[2]), w = d.getDay();
+    var cat, place, sub, turno = 'MANHÃ';
+    var treino = low.indexOf('treino') === 0;
+    if (!treino) { cat = 'pv'; place = t.split(' - ')[0]; sub = (a.local || '').replace(/, ([^,]+) - CE$/, ' · $1'); turno = 'PROVA'; }
+    else if (low.indexOf('tarde') > -1 || low.indexOf('noite') > -1) { cat = 'tn'; place = 'Beira Mar'; sub = 'Corrida'; turno = 'TARDE|NOITE'; }
+    else if (low.indexOf('sabiaguaba') > -1) { cat = 'sb'; place = 'Sabiaguaba'; sub = 'Ciclismo · CE-010'; }
+    else if (low.indexOf('iguatemi') > -1) { cat = 'ig'; place = 'Iguatemi'; sub = 'Corrida'; }
+    else if (low.indexOf('jardins de monet') > -1) { cat = 'eu'; place = 'Jardins de Monet'; sub = 'Eusébio'; }
+    else if (low.indexOf('cidade alpha') > -1) { cat = 'eu'; place = 'Cidade Alpha'; sub = 'Eusébio'; }
+    else if (low.indexOf('beira mar') > -1) { cat = 'bm'; place = 'Beira Mar'; sub = 'Corrida'; }
+    else { cat = 'outro'; place = t.replace(/^Treino /, '').split(' - ')[0]; sub = ''; }
+    var key = w === 1 ? (cat === 'tn' ? 'seg_n' : 'seg_m') : ['dom','seg_m','ter','qua','ter','sex','sab'][w];
+    var dm = p[2] + '/' + p[1];
+    return { url: a.url, capa: a.capa, time: d.getTime(), cat: cat, place: place, sub: sub, turno: turno,
+      day: p[2], wd: WD[w], date: WDL[w] + ', ' + dm, short: WD[w] + ', ' + dm,
+      kind: turno === 'PROVA' ? 'Prova' : (turno === 'MANHÃ' ? 'Manhã' : 'Tarde|Noite'),
+      bg: COL[key][0], ink: COL[key][1] };
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var chev = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db8a8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+
+  function renderEvent(A, today) {
+    var provas = A.filter(function (a) { return a.cat === 'pv'; });
+    if (!provas.length) return;
+    var next = provas.filter(function (a) { return a.time >= today; }).sort(function (x, y) { return x.time - y.time; })[0];
+    var ev = next || provas.slice().sort(function (x, y) { return y.time - x.time; })[0];
+    $('evLink').href = ev.url;
+    $('evTag').textContent = (next ? 'PRÓXIMA PROVA · ' : 'ÚLTIMA PROVA · ') + ev.short;
+    $('evName').textContent = ev.place;
+    $('evWhere').textContent = ev.sub;
+    $('evCta').textContent = next ? 'Ver álbum da prova' : 'Ver fotos da prova';
+    if (ev.capa) { $('evImg').src = ev.capa; $('evImg').alt = 'Capa do álbum ' + ev.place; }
+    $('evento').hidden = false;
+  }
+  function renderToday(A, today) {
+    var latest = Math.max.apply(null, A.filter(function (a) { return a.time <= today; }).map(function (a) { return a.time; }));
+    var items = A.filter(function (a) { return a.time === latest; });
+    state.latest = latest;
+    $('hojeTitle').textContent = latest === today ? 'Saiu hoje' : 'Últimos álbuns';
+    $('hojeData').textContent = items.length ? items[0].date : '';
+    $('hojeRow').innerHTML = items.map(function (a) {
+      return '<a class="today" href="' + esc(a.url) + '" target="_blank" rel="noopener" style="background:' + a.bg + ';color:' + a.ink + '">' +
+        '<span class="tag">NOVO</span><span style="display:flex;flex-direction:column;gap:4px">' +
+        '<span class="k">' + esc(a.turno) + '</span><span class="p">' + esc(a.place) + '</span><span class="s">' + esc(a.sub) + '</span></span></a>';
+    }).join('');
+  }
+  function renderChips() {
+    $('chips').innerHTML = FILTERS.map(function (f) {
+      return '<button class="chip" type="button" data-f="' + f[0] + '" aria-pressed="' + (state.f === f[0]) + '">' + f[1] + '</button>';
+    }).join('');
+  }
+  function renderList() {
+    var f = state.f;
+    var rows = state.all.filter(function (a) {
+      if (f === 'todos') return a.time !== state.latest && a.time <= state.today;
+      return a.cat === f;
+    });
+    var shown = rows.slice(0, state.limit);
+    $('list').innerHTML = shown.length ? shown.map(function (a) {
+      return '<a class="item" href="' + esc(a.url) + '" target="_blank" rel="noopener">' +
+        '<span class="badge" style="background:' + a.bg + ';color:' + a.ink + '"><b>' + a.day + '</b><i>' + a.wd + '</i></span>' +
+        '<span class="t"><b>' + esc(a.place) + '</b><small>' + a.kind + ' · ' + a.date + '</small></span>' + chev + '</a>';
+    }).join('') : '<p class="empty">Nenhum álbum desse local nos últimos dias.</p>';
+    $('more').hidden = rows.length <= state.limit;
+    $('allLink').hidden = rows.length > state.limit;
+  }
+
+  $('chips').addEventListener('click', function (e) {
+    var b = e.target.closest('.chip'); if (!b) return;
+    state.f = b.getAttribute('data-f'); state.limit = 8; renderChips(); renderList();
+  });
+  $('more').addEventListener('click', function () { state.limit += 8; renderList(); });
+  $('pix').addEventListener('click', function () {
+    var done = function () { var t = $('toast'); t.classList.add('on'); setTimeout(function () { t.classList.remove('on'); }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(PIX).then(done, function () { prompt('Chave Pix:', PIX); });
+    else prompt('Chave Pix:', PIX);
+  });
+
+  renderChips();
+  fetch('/data/albums.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) {
+    var now = new Date(); now.setHours(0, 0, 0, 0);
+    state.today = now.getTime();
+    state.all = (j.albums || []).map(parse).sort(function (x, y) { return y.time - x.time; });
+    renderEvent(state.all, state.today);
+    renderToday(state.all, state.today);
+    renderList();
+  }).catch(function () {
+    $('hojeRow').innerHTML = '<p class="empty" style="flex:1">Não consegui carregar os álbuns agora. Veja direto na <a href="https://fotopix.com.br" style="color:#a8d5b5">Fotopix</a>.</p>';
+  });
+})();
+</script>
 </body>
 </html>

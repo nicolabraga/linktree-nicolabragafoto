@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-18T18:40:31-03:00",
+  "updatedAt": "2026-12-19T07:00:16-03:00",
   "albums": [
+    {
+      "id": "2c27de",
+      "emoji": "🌊",
+      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
+      "date": "19/12/2026",
+      "iso": "2026-12-19",
+      "url": "https://fotopix.com.br/album/2c27de-treino-beira-mar-corrida-manha-fortaleza-19122026",
+      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/599ca2314b6231a8911291e29d6ecf4c/v2_6af1e2ca-0c2e-44a7-b612-d3788d6730f6.jpg"
+    },
     {
       "id": "2c292c",
       "emoji": "🌆",
@@ -52,16 +62,6 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/60c60c7072a8e72307113c10a31808b1/v2_b65b0637-a142-4680-a523-5e6ba823b6a8.jpg"
     },
     {
-      "id": "2c2916",
-      "emoji": "🌆",
-      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
-      "date": "16/12/2026",
-      "iso": "2026-12-16",
-      "url": "https://fotopix.com.br/album/2c2916-treino-beira-mar-corrida-tardenoite-fortaleza-16122026",
-      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/17747c085aa1eb158c89a05e409dd1ca/v2_f2685ec3-4613-443c-81c2-490cf30eee8e.jpg"
-    },
-    {
       "id": "2c27c2",
       "emoji": "🌊",
       "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
@@ -70,6 +70,16 @@
       "url": "https://fotopix.com.br/album/2c27c2-treino-beira-mar-corrida-manha-fortaleza-16122026",
       "local": "Beira Mar de Fortaleza, Fortaleza - CE",
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/25e5c622b538da21a3d97dbeb4adcd4c/v2_41eb1202-81b4-4695-97ca-72b4562e2bd0.jpg"
+    },
+    {
+      "id": "2c2916",
+      "emoji": "🌆",
+      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
+      "date": "16/12/2026",
+      "iso": "2026-12-16",
+      "url": "https://fotopix.com.br/album/2c2916-treino-beira-mar-corrida-tardenoite-fortaleza-16122026",
+      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/17747c085aa1eb158c89a05e409dd1ca/v2_f2685ec3-4613-443c-81c2-490cf30eee8e.jpg"
     },
     {
       "id": "2c27b8",
@@ -112,6 +122,16 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/dba9f6c16abd306b31b46139b5592177/v2_2caa345a-71f2-490b-a0e6-8866db6c8ec3.jpg"
     },
     {
+      "id": "2c27b4",
+      "emoji": "🌊",
+      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
+      "date": "14/12/2026",
+      "iso": "2026-12-14",
+      "url": "https://fotopix.com.br/album/2c27b4-treino-beira-mar-corrida-manha-fortaleza-14122026",
+      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/8e3230efd93088a48de05fe409a1059b/v2_f24adb92-9052-47c8-b172-459d79ef1a0c.jpg"
+    },
+    {
       "id": "2c2906",
       "emoji": "🌆",
       "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
@@ -122,14 +142,14 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/27658a8f40eb146ff32b5a1cc0807c23/v2_54943302-7654-4d6f-a117-ce367cf8bd65.jpg"
     },
     {
-      "id": "2c27b4",
-      "emoji": "🌊",
-      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
-      "date": "14/12/2026",
-      "iso": "2026-12-14",
-      "url": "https://fotopix.com.br/album/2c27b4-treino-beira-mar-corrida-manha-fortaleza-14122026",
+      "id": "2c28fb",
+      "emoji": "🌆",
+      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
+      "date": "13/12/2026",
+      "iso": "2026-12-13",
+      "url": "https://fotopix.com.br/album/2c28fb-treino-beira-mar-corrida-tardenoite-fortaleza-13122026",
       "local": "Beira Mar de Fortaleza, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/8e3230efd93088a48de05fe409a1059b/v2_f24adb92-9052-47c8-b172-459d79ef1a0c.jpg"
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/dea1c5d4741cdce6a5ae7de111f16273/v2_35e67f9d-bf09-4423-869e-5f28768a1b3a.jpg"
     },
     {
       "id": "2cc05f",
@@ -152,14 +172,14 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/d8f470a78e1f5d32372d9a952aa2489e/v2_0ca0d77b-1a22-44b2-a405-46789ee2458b.jpg"
     },
     {
-      "id": "2c28fb",
-      "emoji": "🌆",
-      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
-      "date": "13/12/2026",
-      "iso": "2026-12-13",
-      "url": "https://fotopix.com.br/album/2c28fb-treino-beira-mar-corrida-tardenoite-fortaleza-13122026",
+      "id": "2c27a1",
+      "emoji": "🌊",
+      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
+      "date": "12/12/2026",
+      "iso": "2026-12-12",
+      "url": "https://fotopix.com.br/album/2c27a1-treino-beira-mar-corrida-manha-fortaleza-12122026",
       "local": "Beira Mar de Fortaleza, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/dea1c5d4741cdce6a5ae7de111f16273/v2_35e67f9d-bf09-4423-869e-5f28768a1b3a.jpg"
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/6c790ed0cd56cb132802231981915de6/v2_2983f655-706f-4518-b52a-1c29f5448f68.jpg"
     },
     {
       "id": "2c28f4",
@@ -172,14 +192,14 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/217ec4e4b6d9590fb9d34b7c34f00818/v2_d40d4cee-db85-45b3-bce2-387132b83bc7.jpg"
     },
     {
-      "id": "2c27a1",
+      "id": "2c2796",
       "emoji": "🌊",
       "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
-      "date": "12/12/2026",
-      "iso": "2026-12-12",
-      "url": "https://fotopix.com.br/album/2c27a1-treino-beira-mar-corrida-manha-fortaleza-12122026",
+      "date": "11/12/2026",
+      "iso": "2026-12-11",
+      "url": "https://fotopix.com.br/album/2c2796-treino-beira-mar-corrida-manha-fortaleza-11122026",
       "local": "Beira Mar de Fortaleza, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/6c790ed0cd56cb132802231981915de6/v2_2983f655-706f-4518-b52a-1c29f5448f68.jpg"
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/b15cee1c24748c57014e76f8a2dd85da/v2_750c1553-5a6d-4c49-9aa5-c5176c890b5f.jpg"
     },
     {
       "id": "2c28e6",
@@ -190,16 +210,6 @@
       "url": "https://fotopix.com.br/album/2c28e6-treino-beira-mar-corrida-tardenoite-fortaleza-11122026",
       "local": "Beira Mar de Fortaleza, Fortaleza - CE",
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/d913c7e414629fd571c8ebe9f70e21cb/v2_2eeaf21f-02cf-4512-8355-689fca523fcf.jpg"
-    },
-    {
-      "id": "2c2796",
-      "emoji": "🌊",
-      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
-      "date": "11/12/2026",
-      "iso": "2026-12-11",
-      "url": "https://fotopix.com.br/album/2c2796-treino-beira-mar-corrida-manha-fortaleza-11122026",
-      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/b15cee1c24748c57014e76f8a2dd85da/v2_750c1553-5a6d-4c49-9aa5-c5176c890b5f.jpg"
     },
     {
       "id": "2c2a5d",
@@ -322,6 +332,16 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/6354eb3dad837fa78673274479e79651/v2_dc70f7d2-6a35-4a59-8c36-55e69b0dbfa5.jpg"
     },
     {
+      "id": "2c29b6",
+      "emoji": "🚴",
+      "title": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza",
+      "date": "08/12/2026",
+      "iso": "2026-12-08",
+      "url": "https://fotopix.com.br/album/2c29b6-treino-sabiaguaba-ciclismo-ce010-fortaleza-08122026",
+      "local": "CE-010, Fortaleza - CE",
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/071b9af1c1711e9a4550a8049e959221/v2_baef3715-0482-4c57-8593-c17d8f62680d.jpg"
+    },
+    {
       "id": "2c9959",
       "emoji": "📷",
       "title": "Treino Jardins de Monet Corrida Manhã - Eusébio",
@@ -332,16 +352,6 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/93d15fc08c7c88678fc10c579be8b2f6/v2_a4b1be2b-cbf8-4ff5-9b35-46363d7814a3.jpg"
     },
     {
-      "id": "2c2767",
-      "emoji": "🌊",
-      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
-      "date": "07/12/2026",
-      "iso": "2026-12-07",
-      "url": "https://fotopix.com.br/album/2c2767-treino-beira-mar-corrida-manha-fortaleza-07122026",
-      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/81e18330d1311b0df021f412fddc319c/v2_b2fbbe38-bd1a-464e-a5b6-b9c126b0dbb6.jpg"
-    },
-    {
       "id": "2c28c3",
       "emoji": "🌆",
       "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
@@ -350,6 +360,16 @@
       "url": "https://fotopix.com.br/album/2c28c3-treino-beira-mar-corrida-tardenoite-fortaleza-07122026",
       "local": "Beira Mar de Fortaleza, Fortaleza - CE",
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/50f934dbd5d8400afac39560445e144e/v2_d6b59499-bf09-415a-9732-735a87281b33.jpg"
+    },
+    {
+      "id": "2c2767",
+      "emoji": "🌊",
+      "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
+      "date": "07/12/2026",
+      "iso": "2026-12-07",
+      "url": "https://fotopix.com.br/album/2c2767-treino-beira-mar-corrida-manha-fortaleza-07122026",
+      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/81e18330d1311b0df021f412fddc319c/v2_b2fbbe38-bd1a-464e-a5b6-b9c126b0dbb6.jpg"
     },
     {
       "id": "2c2a39",
@@ -382,16 +402,6 @@
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/38db7f47343a48d19ef1c4df425cbdcc/v2_c2b1f9be-0bf3-43ea-95cc-983bcb73f564.jpg"
     },
     {
-      "id": "2c28ab",
-      "emoji": "🌆",
-      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
-      "date": "05/12/2026",
-      "iso": "2026-12-05",
-      "url": "https://fotopix.com.br/album/2c28ab-treino-beira-mar-corrida-tardenoite-fortaleza-05122026",
-      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/c36d2231d9ec141c656db3c202bff043/v2_2b304a38-f00a-4e15-adda-6d9900724daf.jpg"
-    },
-    {
       "id": "2c274c",
       "emoji": "🌊",
       "title": "Treino Beira Mar Corrida Manhã - Fortaleza",
@@ -400,6 +410,16 @@
       "url": "https://fotopix.com.br/album/2c274c-treino-beira-mar-corrida-manha-fortaleza-05122026",
       "local": "Beira Mar de Fortaleza, Fortaleza - CE",
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/354fa89d083c357449b97662081a7a4b/v2_128b6dc0-35f2-4648-a6f2-7690ecf88d27.jpg"
+    },
+    {
+      "id": "2c28ab",
+      "emoji": "🌆",
+      "title": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza",
+      "date": "05/12/2026",
+      "iso": "2026-12-05",
+      "url": "https://fotopix.com.br/album/2c28ab-treino-beira-mar-corrida-tardenoite-fortaleza-05122026",
+      "local": "Beira Mar de Fortaleza, Fortaleza - CE",
+      "capa": "https://d2hk32cswy6zx7.cloudfront.net/c36d2231d9ec141c656db3c202bff043/v2_2b304a38-f00a-4e15-adda-6d9900724daf.jpg"
     },
     {
       "id": "2c2a2c",
@@ -460,26 +480,6 @@
       "url": "https://fotopix.com.br/album/2c5f40-treino-cidade-alpha-corrida-manha-eusebio-03122026",
       "local": "Cidade Alpha, Eusébio - CE",
       "capa": "https://d2hk32cswy6zx7.cloudfront.net/eb3cdb8cdaf8538da776533c883e2651/v2_3d739157-96b7-4a3d-ba98-4158b211afcf.jpg"
-    },
-    {
-      "id": "2c2a1d",
-      "emoji": "📷",
-      "title": "Treino Iguatemi Corrida Manhã - Fortaleza",
-      "date": "03/12/2026",
-      "iso": "2026-12-03",
-      "url": "https://fotopix.com.br/album/2c2a1d-treino-iguatemi-corrida-manha-fortaleza-03122026",
-      "local": "Shopping Iguatemi Bosque, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/683df236fe6cb746ac3c24b0ba54dc2a/v2_ef61d082-c42e-4553-818c-47bb27305f6b.jpg"
-    },
-    {
-      "id": "2c29ab",
-      "emoji": "🚴",
-      "title": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza",
-      "date": "03/12/2026",
-      "iso": "2026-12-03",
-      "url": "https://fotopix.com.br/album/2c29ab-treino-sabiaguaba-ciclismo-ce010-fortaleza-03122026",
-      "local": "CE-010, Fortaleza - CE",
-      "capa": "https://d2hk32cswy6zx7.cloudfront.net/50d18960b8f0f694f5a176cb648e3a48/v2_6d97753a-dffb-4013-b3da-81bbe96d18ae.jpg"
     }
   ]
 }
